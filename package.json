@@ -48,9 +48,9 @@
 	},
 	"devDependencies": {
 		"@kunoichi/grab-deps": "^3.3.0",
-		"@wordpress/env": "^12.2.0",
+		"@wordpress/env": "^12.3.0",
 		"@wordpress/scripts": "^37.3.0",
-		"globals": "^17.14.0",
+		"globals": "^17.15.0",
 		"husky": "^9.1.7",
 		"npm-watch": "^0.13.0",
 		"postcss": "^8.5.34",
