@@ -31,12 +31,6 @@ parameters:
 			path: app/Hametuha/Thread/Command.php
 
 		-
-			message: '#^Parameter \#1 \$text of function esc_attr expects string, int given\.$#'
-			identifier: argument.type
-			count: 2
-			path: app/Hametuha/Thread/Hooks/AdminSetting.php
-
-		-
 			message: '#^Action callback returns int but should not return anything\.$#'
 			identifier: return.void
 			count: 1
@@ -61,82 +55,10 @@ parameters:
 			path: app/Hametuha/Thread/Hooks/AutoClose.php
 
 		-
-			message: '#^Parameter \#1 \$post of function get_post expects int\|WP_Post\|null, string given\.$#'
-			identifier: argument.type
-			count: 1
-			path: app/Hametuha/Thread/Hooks/AutoClose.php
-
-		-
-			message: '#^Parameter \#1 \$comment_id of function delete_comment_meta expects int, string given\.$#'
-			identifier: argument.type
-			count: 1
-			path: app/Hametuha/Thread/Hooks/BestAnswer.php
-
-		-
-			message: '#^Parameter \#1 \$comment_id of function get_comment_meta expects int, string given\.$#'
-			identifier: argument.type
-			count: 1
-			path: app/Hametuha/Thread/Hooks/BestAnswer.php
-
-		-
-			message: '#^Parameter \#1 \$comment_id of function update_comment_meta expects int, string given\.$#'
-			identifier: argument.type
-			count: 1
-			path: app/Hametuha/Thread/Hooks/BestAnswer.php
-
-		-
-			message: '#^Parameter \#1 \$post of function get_post_type expects int\|WP_Post\|null, string given\.$#'
-			identifier: argument.type
-			count: 1
-			path: app/Hametuha/Thread/Hooks/BestAnswer.php
-
-		-
-			message: '#^Parameter \#1 \$post of function hamethread_get_best_answer expects int\|WP_Post\|null, string given\.$#'
-			identifier: argument.type
-			count: 1
-			path: app/Hametuha/Thread/Hooks/BestAnswer.php
-
-		-
-			message: '#^Parameter \#1 \$post of function hamethread_has_best_answer expects int\|WP_Post\|null, string given\.$#'
-			identifier: argument.type
-			count: 1
-			path: app/Hametuha/Thread/Hooks/BestAnswer.php
-
-		-
-			message: '#^Parameter \#1 \$thread_id of static method Hametuha\\Thread\\Model\\ThreadModel\:\:is_resolved\(\) expects int, string given\.$#'
-			identifier: argument.type
-			count: 1
-			path: app/Hametuha/Thread/Hooks/BestAnswer.php
-
-		-
-			message: '#^Parameter \#1 \$thread_id of static method Hametuha\\Thread\\Model\\ThreadModel\:\:set_resolved\(\) expects int, string given\.$#'
-			identifier: argument.type
-			count: 1
-			path: app/Hametuha/Thread/Hooks/BestAnswer.php
-
-		-
 			message: '#^Unreachable statement \- code above always terminates\.$#'
 			identifier: deadCode.unreachable
 			count: 3
 			path: app/Hametuha/Thread/Hooks/PostType.php
-
-		-
-			message: '#^Parameter \#1 \$post of function get_permalink expects int\|WP_Post, string given\.$#'
-			identifier: argument.type
-			count: 1
-			path: app/Hametuha/Thread/Hooks/SupportNotification.php
-
-		-
-			message: '#^Parameter \#1 \$post of function get_the_title expects int\|WP_Post, string given\.$#'
-			identifier: argument.type
-			count: 1
-			path: app/Hametuha/Thread/Hooks/SupportNotification.php
-
-		-
-			message: '#^Parameter \#1 \$post of method Hametuha\\Thread\\Hooks\\SupportNotification\:\:get_subscribers\(\) expects int\|WP_Post\|null, string given\.$#'
-			identifier: argument.type
-			count: 1
-			path: app/Hametuha/Thread/Hooks/SupportNotification.php
 
 		-
 			message: '#^Parameter \#1 \$user_id of function get_userdata expects int, string given\.$#'
@@ -175,31 +97,7 @@ parameters:
 			path: app/Hametuha/Thread/Pattern/RestBase.php
 
 		-
-			message: '#^Parameter \#1 \$post of function get_permalink expects int\|WP_Post, string given\.$#'
-			identifier: argument.type
-			count: 2
-			path: app/Hametuha/Thread/Rest/RestBestAnswer.php
-
-		-
-			message: '#^Parameter \#1 \$post_id of function wp_update_comment_count_now expects int, string given\.$#'
-			identifier: argument.type
-			count: 1
-			path: app/Hametuha/Thread/Rest/RestComment.php
-
-		-
-			message: '#^Parameter \#2 \.\.\.\$values of function sprintf expects bool\|float\|int\|string\|null, array\<string, int\> given\.$#'
-			identifier: argument.type
-			count: 1
-			path: app/Hametuha/Thread/Rest/RestComment.php
-
-		-
 			message: '#^Parameter \#2 \$user_id of function hamethread_user_can_comment expects null, int\<0, max\> given\.$#'
-			identifier: argument.type
-			count: 1
-			path: app/Hametuha/Thread/Rest/RestCommentNew.php
-
-		-
-			message: '#^Parameter \#2 \.\.\.\$values of function sprintf expects bool\|float\|int\|string\|null, array\<string, int\> given\.$#'
 			identifier: argument.type
 			count: 1
 			path: app/Hametuha/Thread/Rest/RestCommentNew.php
@@ -265,28 +163,10 @@ parameters:
 			path: app/Hametuha/Thread/Rest/RestVote.php
 
 		-
-			message: '#^Parameter \#3 \$post of function comment_class expects int\|WP_Post\|null, string given\.$#'
-			identifier: argument.type
-			count: 1
-			path: app/Hametuha/Thread/UI/CommentForm.php
-
-		-
-			message: '#^Strict comparison using \=\=\= between int\<0, max\> and string will always evaluate to false\.$#'
-			identifier: identical.alwaysFalse
-			count: 1
-			path: app/Hametuha/Thread/UI/CommentForm.php
-
-		-
 			message: '#^Unreachable statement \- code above always terminates\.$#'
 			identifier: deadCode.unreachable
 			count: 2
 			path: app/Hametuha/Thread/UI/ThreadEditor.php
-
-		-
-			message: '#^Function hamethread_last_commented\(\) should return bool\|int\|string but return statement is missing\.$#'
-			identifier: return.missing
-			count: 1
-			path: functions.php
 
 		-
 			message: '#^Function hamethread_template\(\) should return string but return statement is missing\.$#'
@@ -301,31 +181,7 @@ parameters:
 			path: functions.php
 
 		-
-			message: '#^Parameter \#1 \$comment_id of function get_comment_meta expects int, string given\.$#'
-			identifier: argument.type
-			count: 1
-			path: functions.php
-
-		-
-			message: '#^Parameter \#1 \$comment_id of method Hametuha\\Thread\\Rest\\RestVote\:\:is_voted\(\) expects int, string given\.$#'
-			identifier: argument.type
-			count: 1
-			path: functions.php
-
-		-
-			message: '#^Parameter \#1 \$post of function get_post expects int\|WP_Post\|null, string given\.$#'
-			identifier: argument.type
-			count: 1
-			path: functions.php
-
-		-
 			message: '#^Parameter \#1 \$user_id of function get_userdata expects int, string given\.$#'
 			identifier: argument.type
 			count: 1
 			path: functions.php
-
-		-
-			message: '#^Parameter \#1 \$comment_id of function get_comment_meta expects int, string given\.$#'
-			identifier: argument.type
-			count: 2
-			path: includes/best-answer.php

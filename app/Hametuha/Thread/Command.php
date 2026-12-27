@@ -172,13 +172,13 @@ class Command extends \WP_CLI_Command {
 				$commenter_id = $all_users[ array_rand( $all_users ) ];
 				$commenter    = get_user_by( 'ID', $commenter_id );
 				$comment_id   = wp_insert_comment( [
-					'comment_post_ID'  => $post_id,
-					'comment_author'   => $commenter->display_name,
-					'comment_email'    => $commenter->user_email,
-					'user_id'          => $commenter_id,
-					'comment_content'  => $comment_texts[ array_rand( $comment_texts ) ],
-					'comment_approved' => 1,
-					'comment_date'     => gmdate( 'Y-m-d H:i:s', strtotime( sprintf( '-%d hours', wp_rand( 0, 720 ) ) ) ),
+					'comment_post_ID'      => $post_id,
+					'comment_author'       => $commenter->display_name,
+					'comment_author_email' => $commenter->user_email,
+					'user_id'              => $commenter->ID,
+					'comment_content'      => $comment_texts[ array_rand( $comment_texts ) ],
+					'comment_approved'     => 1,
+					'comment_date'         => gmdate( 'Y-m-d H:i:s', strtotime( sprintf( '-%d hours', wp_rand( 0, 720 ) ) ) ),
 				] );
 				if ( $comment_id ) {
 					$comment_ids[] = $comment_id;
