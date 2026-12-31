@@ -131,8 +131,8 @@ class RestThreads extends RestBase {
 		}
 		$response = new \WP_REST_Response( $results );
 		$response->set_headers( [
-			'X-WP-Total'    => $query->found_posts,
-			'X-WP-Max-Page' => $query->max_num_pages,
+			'X-WP-Total'    => (string) $query->found_posts,
+			'X-WP-Max-Page' => (string) $query->max_num_pages,
 		] );
 		return $response;
 	}

@@ -97,7 +97,9 @@ class CommentForm extends AbstractUI {
 	 */
 	public function user_can_edit_comment( $comment ) {
 		$comment = get_comment( $comment );
-		if ( get_current_user_id() === $comment->user_id ) {
+		$user_id = get_current_user_id();
+		// Not only comparison, because guest(0) matches comments without user(0).
+		if ( $user_id && (int) $comment->user_id === $user_id ) {
 			// Comment owner
 			$can = true;
 		} elseif ( current_user_can( 'moderate_comments' ) ) {

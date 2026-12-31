@@ -116,10 +116,12 @@ class RestComment extends RestCommentNew {
 			'user'    => get_current_user_id(),
 		] );
 		do_action( 'hamethread_comment_updated', $comment_id, $request );
+		// Not thread_id in URL, because it may not be the thread of this comment.
+		$post_id  = (int) get_comment( $comment_id )->comment_post_ID;
 		$comment  = new CommentModel( $comment_id );
 		$response = new \WP_REST_Response( $comment->to_array() );
 		$response->set_headers( [
-			sprintf( 'X-WP-COMMENT-COUNT: %d', get_comment_count( $request->get_param( 'thread_id' ) ) ),
+			'X-WP-COMMENT-COUNT' => (string) get_comment_count( $post_id )['approved'],
 		] );
 		return $response;
 	}

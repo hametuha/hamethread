@@ -154,7 +154,7 @@ class RestCommentNew extends RestBase {
 		$comment  = new CommentModel( $comment_id );
 		$response = new \WP_REST_Response( $comment->to_array() );
 		$response->set_headers( [
-			sprintf( 'X-WP-COMMENT-COUNT: %d', get_comment_count( $post_id ) ),
+			'X-WP-COMMENT-COUNT' => (string) get_comment_count( $post_id )['approved'],
 		] );
 		return $response;
 	}
